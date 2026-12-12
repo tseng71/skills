@@ -1,0 +1,274 @@
+{
+  "version": 3,
+  "skills": {
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "skillFolderHash": "b86e3967846abb5beeeb874410d8f2ebf6a3f5e1",
+      "installedAt": "2026-01-26T07:09:07.421Z",
+      "updatedAt": "2026-01-26T07:09:07.421Z"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+      "installedAt": "2026-01-26T08:40:48.676Z",
+      "updatedAt": "2026-01-26T08:40:48.676Z"
+    },
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/remotion-dev/skills.git",
+      "skillPath": "skills/remotion/SKILL.md",
+      "skillFolderHash": "9571b6f1d9b42233e4ce48ad121933574d67023c",
+      "installedAt": "2026-01-26T08:42:44.256Z",
+      "updatedAt": "2026-01-26T08:42:44.256Z"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "skillFolderHash": "928950704df8a8b885c03de5da626331e6f29cf8",
+      "installedAt": "2026-01-26T08:44:09.141Z",
+      "updatedAt": "2026-01-26T08:44:09.141Z"
+    },
+    "skill-creator": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "skillFolderHash": "7bd8fc459f09f0e14dcc2adbb4a5a58e60ea755c",
+      "installedAt": "2026-01-26T08:45:05.329Z",
+      "updatedAt": "2026-01-26T08:45:05.329Z"
+    },
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "skillFolderHash": "d7142a76cedb577cee55aa6b772e8837eb442e88",
+      "installedAt": "2026-01-26T08:45:55.875Z",
+      "updatedAt": "2026-01-26T08:45:55.875Z"
+    },
+    "seo-audit": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "skillFolderHash": "82191da7a75f38d453ee36ee1ab6397d7ae7c401",
+      "installedAt": "2026-01-26T08:46:45.629Z",
+      "updatedAt": "2026-01-26T08:46:45.629Z"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/supabase/agent-skills.git",
+      "skillPath": "skills/postgres-best-practices/SKILL.md",
+      "skillFolderHash": "e549f070fca7ca2284e06f17e8a27260443aaf0d",
+      "installedAt": "2026-01-26T08:47:37.805Z",
+      "updatedAt": "2026-01-26T08:47:37.805Z"
+    },
+    "audit-website": {
+      "source": "squirrelscan/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/squirrelscan/skills.git",
+      "skillPath": "audit-website/SKILL.md",
+      "skillFolderHash": "a8ed558631926ce9b1236bd041225deeaf703f28",
+      "installedAt": "2026-01-26T08:48:38.111Z",
+      "updatedAt": "2026-01-26T08:55:29.701Z"
+    },
+    "building-native-ui": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo-app-design/skills/building-native-ui/SKILL.md",
+      "skillFolderHash": "9e899e3ea35aecf476bbd1b1f440025b66712d46",
+      "installedAt": "2026-01-26T08:49:39.351Z",
+      "updatedAt": "2026-01-26T08:49:39.351Z"
+    },
+    "baoyu-article-illustrator": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-article-illustrator/SKILL.md",
+      "skillFolderHash": "95073300f16494de7019f15bd142e83e164e48bb",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:56:59.508Z",
+      "updatedAt": "2026-03-07T12:56:59.508Z"
+    },
+    "baoyu-comic": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-comic/SKILL.md",
+      "skillFolderHash": "6f086984cfaf52223eb0c1f20a64cd6e57e4cbc1",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:00.010Z",
+      "updatedAt": "2026-03-07T12:57:00.010Z"
+    },
+    "baoyu-compress-image": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-compress-image/SKILL.md",
+      "skillFolderHash": "5ffc8f43da8138e6bd8624bd58e6926540086133",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:00.529Z",
+      "updatedAt": "2026-03-07T12:57:00.529Z"
+    },
+    "baoyu-cover-image": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-cover-image/SKILL.md",
+      "skillFolderHash": "d13e92a835bcaebc7735cf73c4b709e9800b304a",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:01.075Z",
+      "updatedAt": "2026-03-07T12:57:01.075Z"
+    },
+    "baoyu-danger-gemini-web": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-danger-gemini-web/SKILL.md",
+      "skillFolderHash": "26bc09ffe301f283c51e386b9b00bbcbe5dbcfdc",
+      "pluginName": "ai-generation-skills",
+      "installedAt": "2026-03-07T12:57:01.550Z",
+      "updatedAt": "2026-03-07T12:57:01.550Z"
+    },
+    "baoyu-danger-x-to-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-danger-x-to-markdown/SKILL.md",
+      "skillFolderHash": "cfcd8fc9fb9e80f1d87f36b859ed4ee0199a9f83",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:02.026Z",
+      "updatedAt": "2026-03-07T12:57:02.026Z"
+    },
+    "baoyu-format-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-format-markdown/SKILL.md",
+      "skillFolderHash": "eeba746ea5e32e27c3f13d8b5eaabafb1a7c9e4a",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:02.489Z",
+      "updatedAt": "2026-03-07T12:57:02.489Z"
+    },
+    "baoyu-image-gen": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-image-gen/SKILL.md",
+      "skillFolderHash": "e6e4897d7206dfc4e4ffe0156309de17acf09290",
+      "pluginName": "ai-generation-skills",
+      "installedAt": "2026-03-07T12:57:02.964Z",
+      "updatedAt": "2026-03-07T12:57:02.964Z"
+    },
+    "baoyu-infographic": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-infographic/SKILL.md",
+      "skillFolderHash": "0a4e771bb93433ea8f09b4e457f20883a5d7e114",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:03.435Z",
+      "updatedAt": "2026-03-07T12:57:03.435Z"
+    },
+    "baoyu-markdown-to-html": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-markdown-to-html/SKILL.md",
+      "skillFolderHash": "9ae55438152b05d860aeb8d91c34df5ecd9c709e",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:03.896Z",
+      "updatedAt": "2026-03-07T12:57:03.896Z"
+    },
+    "baoyu-post-to-wechat": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-post-to-wechat/SKILL.md",
+      "skillFolderHash": "4c5103b4d78a33937fb0fe12db1f3d7cd8c9d9bb",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:04.376Z",
+      "updatedAt": "2026-03-07T12:57:04.376Z"
+    },
+    "baoyu-post-to-weibo": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-post-to-weibo/SKILL.md",
+      "skillFolderHash": "584433baac4904eaaa4179746612103af7340bda",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:04.849Z",
+      "updatedAt": "2026-03-07T12:57:04.849Z"
+    },
+    "baoyu-post-to-x": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-post-to-x/SKILL.md",
+      "skillFolderHash": "489576cc8cb6ec7b431b48ba7c55466e23177506",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:05.343Z",
+      "updatedAt": "2026-03-07T12:57:05.343Z"
+    },
+    "baoyu-slide-deck": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-slide-deck/SKILL.md",
+      "skillFolderHash": "e33abebbc0d10e8763277ebe29b684b634a2756a",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:05.872Z",
+      "updatedAt": "2026-03-07T12:57:05.872Z"
+    },
+    "baoyu-translate": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-translate/SKILL.md",
+      "skillFolderHash": "3bd3f0dd9ae2062a48919ac4160ea10952e1f59d",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:06.437Z",
+      "updatedAt": "2026-03-07T12:57:06.437Z"
+    },
+    "baoyu-url-to-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-url-to-markdown/SKILL.md",
+      "skillFolderHash": "2d77c3e68c18e6cc763e585e81d7a2e885799b94",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-07T12:57:06.947Z",
+      "updatedAt": "2026-03-07T12:57:06.947Z"
+    },
+    "baoyu-xhs-images": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-xhs-images/SKILL.md",
+      "skillFolderHash": "0c7c957840c10040678a9de6aa144309329c5cc8",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-07T12:57:07.487Z",
+      "updatedAt": "2026-03-07T12:57:07.487Z"
+    },
+    "release-skills": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": ".claude/skills/release-skills/SKILL.md",
+      "skillFolderHash": "e55cefafa07e8e123c7170653f9881018be8d51d",
+      "installedAt": "2026-03-07T12:57:07.997Z",
+      "updatedAt": "2026-03-07T12:57:07.997Z"
+    }
+  }
+}

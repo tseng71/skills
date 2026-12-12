@@ -62,3 +62,23 @@ The repository also contains [`pudding-data-story`](./skills/pudding-data-story/
 ## License
 
 MIT
+
+## 我的技能目录（2026-12-12 备份）
+
+| 技能 | 用途 | 原来在哪 |
+|---|---|---|
+| ios-app-build-release | 开发、更新、发版自己的 iOS App 的统一规则 | claude.ai 账号技能 |
+| new-app-prep | 立项准备新 App：热度、竞品、24 语言词表、功能文档、交接提示词 | claude.ai 账号技能 |
+| science-short-video | 制作科普短视频（宇宙/非宇宙系列，中英文，竖横版） | claude.ai 账号技能 |
+| science-short-publish | 把科普短视频存成各平台草稿（不发布） | claude.ai 账号技能 |
+| brainstorm | 头脑风暴、点子树和筛选 | ~/.codex/skills |
+| startup-pressure-test | 压力测试创业点子 | ~/.codex/skills |
+| autofix-pr-browser-loop | 审查—修复—测试—浏览器验证—开 PR 循环 | ~/.codex/skills/dist |
+| image-deck | 用 GPT Image 2 生成整页图片式 PPT | 本仓库维护 |
+| pudding-data-story | 数据故事 | 本仓库维护 |
+
+第三方技能（不是自己写的）只记来源，见 [third-party/README.md](third-party/README.md)。
+
+**恢复方法**：claude.ai 账号技能——把对应文件夹打包成 zip（SKILL.md 在顶层）后在 claude.ai「设置 → 技能」上传；Claude Code / Codex——把文件夹复制到 ~/.claude/skills 或 ~/.codex/skills。
+
+**注意**：本仓库是公开的，技能里只能写文件路径，不要写密码、密钥、令牌。
