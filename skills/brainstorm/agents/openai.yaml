@@ -1,4 +1,0 @@
-interface:
-  display_name: "Brainstorm"
-  short_description: "通过分层点子地图发散探索、自然语言筛选，并保存进度供后续继续"
-  default_prompt: "使用 $brainstorm 帮我头脑风暴，维护点子地图，先发散再按我的目标筛选。"
